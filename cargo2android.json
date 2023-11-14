@@ -1,9 +1,0 @@
-{
-  "dependencies": true,
-  "device": true,
-  "force-rlib": true,
-  "no-host": true,
-  "no-std": true,
-  "run": true,
-  "tests": true
-}
